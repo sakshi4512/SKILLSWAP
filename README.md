@@ -17,19 +17,19 @@ The platform aims to encourage peer-to-peer learning by helping users find indiv
 ## Screenshots
 
 ### Home Page
-![Home page](screensh/home.png)
+![Home page](home.png)
 
 ### Login Page
-![Login page](screensh/login.png)
+![Login page](login.png)
 
 ### About Page
-![About page](screensh/about.png)
+![About page](about.png)
 
 ### Profile Page
-![Profile page](screensh/profile.png)
+![Profile page](profile.png)
 
 ### Matches Page
-![Matches page](screensh/matches.png)
+![Matches page](matches.png)
 
 
 ## Technologies Used
